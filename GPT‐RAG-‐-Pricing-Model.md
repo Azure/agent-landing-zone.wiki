@@ -16,7 +16,8 @@ We should update the Parameters of the following components:
 This is a reference model on pricing of the solution. 
 
 The following information is required to improve the accuracy of the calculation:
-- Number of Chats
-- Prompt Size
-- Maximum numbers of characters in Response
-- Storage Required for all documents.
+  Numbers based on the example above: 
+    - Number of Chats (1 Millon)
+    - Prompt Size (2000 tokens)
+    - Maximum numbers of characters in Response (400 characters)
+    - Storage Required for all documents (1TB).
