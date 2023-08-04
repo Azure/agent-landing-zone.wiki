@@ -14,3 +14,9 @@ We should update the Parameters of the following components:
 - Cosmos DB (10 GB)
 
 This is a reference model on pricing of the solution. 
+
+The following information is required to improve the accuracy of the calculation:
+- Number of Chats
+- Prompt Size
+- Maximum numbers of characters in Response
+- Storage Required for all documents.
