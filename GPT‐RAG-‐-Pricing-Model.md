@@ -23,9 +23,9 @@ The following information is required to improve the accuracy of the calculation
 - Storage Required for all documents (1TB).
 
 
-------------------------
-Calculation for Pricing Calculator:
--------------------------
+---------------------------------------
+Calculation for Tokens in Azure OpenAI
+---------------------------------------
 Prompt:
  
 GPT (Triage) = 450
