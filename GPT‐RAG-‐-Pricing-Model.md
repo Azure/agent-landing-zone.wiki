@@ -1,6 +1,6 @@
 In the following link will find the Pricing Model that include all the components of the solution
 
-https://azure.com/e/269be04781da41ed98fa5225be221f61
+https://azure.com/e/7e2b3a9bf08645abba7fae1d8aa8ef9d
 
 We should update the Parameters of the following components: 
 
