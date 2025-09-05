@@ -1,13 +1,13 @@
 * [Home](Home)
-* Getting Started
-  * [Installation](Installation)
-  * [Configuration](Configuration)
+* [Getting Started](Getting-Started)
 * Architecture
   * [Overview](Architecture-Overview)
-  * [Zero Trust Setup](Zero-Trust)
 * Services
-  * [Orchestrator](Orchestrator)
-  * [Web UI](Web-UI)
-  * [Data Ingestion](Data-Ingestion)
-  * [MCP](MCP)
+  * [Orchestrator](Services/Orchestrator)
+  * [Web UI](Services/Web-UI)
+  * [Data Ingestion](Services/Data-Ingestion)
+  * [MCP](Services/MCP)
+* [Deployment](Deployment)
+* [Permissions](Permissions)
+* [Releases](Releases)
 * [Contributing](Contributing)
