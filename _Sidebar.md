@@ -1,13 +1,16 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* Architecture
+<!-- * Architecture
   * [Overview](Architecture-Overview)
 * Services
   * [Orchestrator](Services/Orchestrator)
   * [Web UI](Services/Web-UI)
   * [Data Ingestion](Services/Data-Ingestion)
-  * [MCP](Services/MCP)
+  * [MCP](Services/MCP) 
+  -->
 * [Deployment](Deployment)
+<!-- 
 * [Permissions](Permissions)
 * [Releases](Releases)
-* [Contributing](Contributing)
+* [Contributing](Contributing) 
+-->

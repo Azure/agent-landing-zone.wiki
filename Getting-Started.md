@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 To deploy this template, you need:

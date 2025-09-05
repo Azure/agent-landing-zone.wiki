@@ -1,5 +1,3 @@
-# Deployment
-
 Choose your preferred method depending on your environment.
 
 ## Basic Architecture (No Network Isolation) ⚙️
