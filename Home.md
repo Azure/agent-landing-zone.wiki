@@ -10,4 +10,4 @@ This accelerator delivers:
 - High availability
 - Auditing support  
 
-👉 Use the sidebar to explore **[Getting Started](Getting-Started)**, **[Architecture](Architecture-Overview)**, and **[Services](Services/Orchestrator)**.
+<!-- 👉 Use the sidebar to explore **[Getting Started](Getting-Started)**, **[Architecture](Architecture-Overview)**, and **[Services](Services/Orchestrator)**. -->
