@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.local/
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+.hypothesis/
+
+# Django / databases / uploads
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+
+# Mypy / Pyre / Type checking
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# PyInstaller
+*.spec
+
+# Sphinx
+docs/_build/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
