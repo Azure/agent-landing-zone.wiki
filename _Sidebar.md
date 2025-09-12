@@ -7,7 +7,7 @@
   * [Orchestrator](Services/Orchestrator)
   * [Data Ingestion](Services/Data-Ingestion)
   * [MCP](Services/MCP)
-* [Admin and User Guide](Admin-Guide/Admin-Guide)
+* [Admin and User Guide](AdminGuide/Admin Guide)
 
 <!-- 
 * [Home](Home)
