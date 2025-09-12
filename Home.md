@@ -1,4 +1,4 @@
-<img src="media/logo.png" alt="Enterprise RAG Logo" width="80" align="left"/>
+<img src="media/logo.png" alt="GPT-RAG Logo" width="80" align="left"/>
 
 ## GPT-RAG Solution Accelerator
 

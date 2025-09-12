@@ -1,20 +1,25 @@
 * [Home](Home)
-* [Getting Started](Getting-Started)
-* [Deployment](Deployment)
-* [Permissions](Permissions)
+* Architecture
+  * [Overview](Architecture-Overview)
+* [How to Deploy](Deployment/How-to-Deploy)  
+* Services
+  * [Web UI](Services/Web-UI)
+  * [Orchestrator](Services/Orchestrator)
+  * [Data Ingestion](Services/Data-Ingestion)
+  * [MCP](Services/MCP)
+* [Admin and User Guide](Admin-Guide/Admin-Guide)
 
 <!-- 
 * [Home](Home)
-* [Getting Started](Getting-Started)
 * Architecture
   * [Overview](Architecture-Overview)
+* [How to Deploy](Deployment/How-to-Deploy)  
 * Services
-  * [Orchestrator](Services/Orchestrator)
   * [Web UI](Services/Web-UI)
+  * [Orchestrator](Services/Orchestrator)
   * [Data Ingestion](Services/Data-Ingestion)
-  * [MCP](Services/MCP) 
-* [Deployment](Deployment)
-* [Permissions](Permissions)
+  * [MCP](Services/MCP)
+* [Admin and User Guide](Admin-Guide/Admin-Guide)
 * [Releases](Releases)
 * [Contributing](Contributing) 
 -->
