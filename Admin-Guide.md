@@ -2,7 +2,8 @@
 
 This guide provides instructions for deploying, configuring, and managing the GPT-RAG solution within a Zero Trust architecture. 
 
-> [!NOTE] The Guide for Release 2 is in an early stage and currently contains limited content — expect additional sections, examples, and operational details to be added over time.
+> [!NOTE] 
+> The Guide for Release 2 is in an early stage and currently contains limited content — expect additional sections, examples, and operational details to be added over time.
 
 ## Table of Contents
 
