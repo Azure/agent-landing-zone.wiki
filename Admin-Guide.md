@@ -109,7 +109,7 @@ By default, **basic feedback** (thumbs up/down) is enabled, while **feedback wit
 
 When enabled, users can provide a **star rating** and a free-text comment. This richer evaluation captures not only whether the response was useful but also **why** the user rated it that way.
 
-![User feedback with rating](media/user_feedback_with_rating.png)
+![User feedback with rating](Guide/media/user_feedback_with_rating.png)
 *User providing rating and comment feedback*
 
 #### Configuration in App Configuration
