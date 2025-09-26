@@ -66,7 +66,7 @@ Beyond classical **Retrieval-Augmented Generation (RAG)** capabilities, the acce
 
 The GPT-RAG Solution Accelerator follows a **modular approach**, consisting of three components: **[Data Ingestion](https://github.com/Azure/gpt-rag-ingestion)**, **[Orchestrator](https://github.com/Azure/gpt-rag-orchestrator)**, and **[Web UI](https://github.com/Azure/gpt-rag-ui)**.
 
-![Zero Trust Architecture](media/admin-guide-homepage.png)
+![Zero Trust Architecture](Guide/media/admin-guide-homepage.png)
 <br>*GPT-RAG UI*
 
 ### Protected Data Access with Zero Trust Design
@@ -87,7 +87,7 @@ Additionally, the solution’s **custom chunking strategy** tailors content segm
 
 The solution leverages a **Zero Trust Architecture** to ensure maximum security and compliance. All components are securely integrated within a virtual network, and communication between services is strictly controlled.
 
-![Zero Trust Architecture](media/architecture-zero-trust.png)
+![Zero Trust Architecture](Guide/media/architecture-zero-trust.png)
 *Zero Trust Architecture*
 
 The diagram above illustrates the Zero Trust architecture. The **GPT-RAG Solution Accelerator** scope encompasses components within the **Enterprise RAG** resource group, providing essential Zero Trust functionalities.
@@ -100,7 +100,7 @@ This section provides step-by-step guides for common administrative tasks.
 
 GPT-RAG includes a **User Feedback Loop** feature that lets users evaluate the assistant’s responses through the UI. Feedback—whether a simple thumbs up/down or a detailed rating with comments—is sent to the application backend, forwarded to the orchestrator for processing, and then stored in **Cosmos DB**. This data can be queried and analyzed to improve answer quality, track performance, and support continuous learning.
 
-![Feedback stored in Cosmos DB](media/feedback_stored_in_cosmos_db.png)
+![Feedback stored in Cosmos DB](Guide/media/feedback_stored_in_cosmos_db.png)
 *User feedback stored in Cosmos DB*
 
 By default, **basic feedback** (thumbs up/down) is enabled, while **feedback with ratings** (star rating and text comments) is disabled. Administrators can enable or disable these options through configuration in the **Azure App Configuration** store.
@@ -119,13 +119,13 @@ The behavior of the feedback loop is controlled by key-values in **Azure App Con
 * **ENABLE\_USER\_FEEDBACK** → Default: `true`
   Controls whether the feedback feature is available at all.
 
-![Enable user feedback](media/enable_user_feedback.png)
+![Enable user feedback](Guide/media/enable_user_feedback.png)
 <BR>*Key to enable or disable user feedback globally*
 
 * **USER\_FEEDBACK\_RATING** → Default: `false`
   Controls whether users can provide detailed feedback with ratings and comments.
 
-![Enable user feedback rating](media/enable_user_feedback_rating.png)
+![Enable user feedback rating](Guide/media/enable_user_feedback_rating.png)
 <BR>*Key to enable or disable detailed rating feedback*
 
 #### Default Settings
