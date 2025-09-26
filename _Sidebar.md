@@ -8,6 +8,7 @@
   * [Data Ingestion](Data-Ingestion)
   * [MCP](MCP)
 * [Admin and User Guide](Admin-Guide)
+* [Networking](Networking)
 
 <!-- 
 * [Home](Home)
